@@ -19,6 +19,7 @@ Second Normal Form (2NF) - Partial dependencies were eliminated by dividing the 
 Third Normal Form (3NF) - Transitive dependencies were eliminated through the use of primary and foreign keys. Operations were stored in independent tables, avoiding redundancies and guaranteeing referential integrity.
 
 ## Database structure and Entity Relationship Model.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/05d05616-ef79-4010-915e-361cab6ffa6f" />
 
 
 ## Instructions to create the database.
