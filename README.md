@@ -1,7 +1,7 @@
 ### Repository Link: https://github.com/valncabs/bd_Valentina_Cabas_Magdalena.git
 ### Recording Path:
 ### Full Name: Valentina Rey Cabas Miranda
-##s Clan: Magdalena
+### Clan: Magdalena
 
 ## Project Description
 Company dedicated to the marketing and distribution of industrial supplies nationwide.
