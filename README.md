@@ -1,7 +1,7 @@
 ### Repository Link: https://github.com/valncabs/bd_Valentina_Cabas_Magdalena.git
 ### Recording Path:
-# Full Name: Valentina Rey Cabas Miranda
-# Clan: Magdalena
+### Full Name: Valentina Rey Cabas Miranda
+##s Clan: Magdalena
 
 ## Project Description
 Company dedicated to the marketing and distribution of industrial supplies nationwide.
@@ -21,7 +21,7 @@ Third Normal Form (3NF) - Transitive dependencies were eliminated through the us
 ## Database structure and Entity Relationship Model.
 
 
-# Instructions to create the database.
+## Instructions to create the database.
 First, the different possible entities were evaluated, then the three normal forms were applied and their attributes and relationships were identified.
 
 ## Instructions to load data.
