@@ -1,5 +1,5 @@
 ### Repository Link: https://github.com/valncabs/bd_Valentina_Cabas_Magdalena.git
-### Recording Path:
+### Recording Path: /home/Cohorte5/Vídeos/Grabaciones de la pantalla/ | /home/Cohorte5/Vídeos/Grabaciones de la pantalla/
 ### Full Name: Valentina Rey Cabas Miranda
 ### Clan: Magdalena
 
